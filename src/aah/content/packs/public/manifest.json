@@ -32,9 +32,9 @@
     {
       "id": "anthropic-research",
       "name": "Anthropic Research (safety/red-team catalog)",
-      "version": "2026-07-20",
+      "version": "24:548228a4",
       "url": "https://www.anthropic.com/research",
-      "retrieved": "2026-07-20",
+      "retrieved": "2026-12-15",
       "live": true
     }
   ],
